@@ -1,40 +1,40 @@
 {
-  "version": "2.0.0-rc.22",
+  "version": "2.0.0-rc.23",
   "channel": "unstable",
-  "pub_date": "2026-12-18T00:57:43Z",
+  "pub_date": "2026-12-23T16:31:53Z",
   "platforms": {
     "darwin-aarch64": [
       {
-        "sha256": "15e460478ec753980f5d4b623facac70c690b7888141005da0a1b89eed378360",
-        "url": "https://r2.kunobi.com/v2.0.0-rc.22/Kunobi_2.0.0-rc.22_darwin_aarch64.app.tar.gz"
+        "sha256": "861d86915dfe0aa93bf055c449df00bb96e6b59df2cd42a41c1d9f2ac4f1e2d0",
+        "url": "https://r2.kunobi.com/v2.0.0-rc.23/Kunobi_2.0.0-rc.23_darwin_aarch64.app.tar.gz"
       },
       {
-        "sha256": "efc4e74d983fde4575f207e2b70b02abfc704dd84c8e8e7e2c515d39fde88479",
-        "url": "https://r2.kunobi.com/v2.0.0-rc.22/Kunobi_2.0.0-rc.22_darwin_aarch64.dmg"
+        "sha256": "c26086b9bfbb7b706876219f57c88993b0390b627308ae03e9c4433139c21483",
+        "url": "https://r2.kunobi.com/v2.0.0-rc.23/Kunobi_2.0.0-rc.23_darwin_aarch64.dmg"
       }
     ],
     "linux-x86_64": [
       {
-        "sha256": "8f3bca2ed4a844ba601844c27aa8f9b2489c73b94f08a91b9ed3ef3e5c209196",
-        "url": "https://r2.kunobi.com/v2.0.0-rc.22/Kunobi_2.0.0-rc.22_linux_x86_64.AppImage"
+        "sha256": "dd1960815b58bb8307bc495d5f19068ff2f583aac9e3dd37a9d8dea963e46b2b",
+        "url": "https://r2.kunobi.com/v2.0.0-rc.23/Kunobi_2.0.0-rc.23_linux_x86_64.AppImage"
       },
       {
-        "sha256": "17adab312729359999df414f03ce6fab280c86378deb58d5e9a645bb91ee1427",
-        "url": "https://r2.kunobi.com/v2.0.0-rc.22/Kunobi_2.0.0-rc.22_linux_x86_64.deb"
+        "sha256": "b1d743d2cd5ace9410e18059b99504dca01a12737cb351369bcb7aefd27d17ed",
+        "url": "https://r2.kunobi.com/v2.0.0-rc.23/Kunobi_2.0.0-rc.23_linux_x86_64.deb"
       },
       {
-        "sha256": "bec6d3309a0baba446ebace289114306f735a922e4a04b168f67a47958e4a36a",
-        "url": "https://r2.kunobi.com/v2.0.0-rc.22/Kunobi_2.0.0-rc.22_linux_x86_64.rpm"
+        "sha256": "cd2c726d2519c9b0384a99c79279fedc62ea64ffc81e3016a1d50d79a3391c6d",
+        "url": "https://r2.kunobi.com/v2.0.0-rc.23/Kunobi_2.0.0-rc.23_linux_x86_64.rpm"
       },
       {
-        "sha256": "294a80195bfc32f4c2e7114a42df4e7af987bed1b9afb46aeb035056634567bd",
-        "url": "https://r2.kunobi.com/v2.0.0-rc.22/Kunobi_2.0.0-rc.22_linux_x86_64.tar.gz"
+        "sha256": "646f84221ea17809a198d7e14e3d5120ad133f61a22b5aba72a7759a5f9f138f",
+        "url": "https://r2.kunobi.com/v2.0.0-rc.23/Kunobi_2.0.0-rc.23_linux_x86_64.tar.gz"
       }
     ],
     "windows-x86_64": [
       {
-        "sha256": "8fe16655acbf6158d68fa2e985c9f55f9b807455fcbbd15fdbd4ec9a35c418f4",
-        "url": "https://r2.kunobi.com/v2.0.0-rc.22/Kunobi_2.0.0-rc.22_windows_x86_64.exe"
+        "sha256": "0ec5cb72bb72e72a6942b64665c298904e4ffc42b6b8a6ee513e117a73dca37e",
+        "url": "https://r2.kunobi.com/v2.0.0-rc.23/Kunobi_2.0.0-rc.23_windows_x86_64.exe"
       }
     ]
   }
